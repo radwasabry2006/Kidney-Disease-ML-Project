@@ -2,13 +2,12 @@
 
 A machine learning project that explores how clinical and laboratory measurements can be used to classify records as chronic kidney disease (CKD) or not CKD. The notebook compares preprocessing strategies, individual classifiers and ensemble methods using a held-out test set and cross-validation.
 
+
 ## Project overview
 
 - **Task** — Binary classification of CKD versus Not CKD.
 - **Dataset** — 400 records, 24 predictors and one target column (`class`).
 - **Final model** — Random Forest, selected after hyperparameter tuning.
-- **Tools** — Python, pandas, NumPy, scikit-learn, SciPy, Matplotlib, Seaborn and joblib.
-
 ## Repository structure
 
 ```text
