@@ -57,6 +57,32 @@ jupyter notebook Data_mining_project.ipynb
 
 Keep `kidney_disease.csv` in the same directory as the notebook. In Jupyter, select **Run All** to reproduce the analysis. The model comparison and grid search may take a few minutes. Package versions can affect results.
 
+## Streamlit web application
+
+Explore the dataset, clean and preprocess it, train classifiers, compare results and make predictions in [Data Science Studio](https://github.com/radwasabry2006/Data-Science-Studio).
+
+The Studio is a separate, dataset-independent application. It trains a model from the uploaded data using the settings you select. Its results may differ from the saved notebook results.
+
+### Run on Windows PowerShell
+
+From a directory where you want to clone the Studio:
+
+~~~powershell
+git clone https://github.com/radwasabry2006/Data-Science-Studio.git
+cd Data-Science-Studio\ds_studio
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run app.py
+~~~
+
+Open the local URL printed in the terminal. Keep the terminal running while using the app.
+
+### Explore the CKD project
+
+1. Upload this repository's kidney_disease.csv in the Studio.
+2. Use Data Cleaning and Data Preprocessing to review the data and configure transformations.
+3. In Machine Learning, select class as the target, choose classification and select Random Forest.
+4. Train the model, review the results and use the Predict tab to try new inputs.
 ## Project documentation
 
 - [Project report](Documentation/Chronic_Kidney_Report.pdf)
